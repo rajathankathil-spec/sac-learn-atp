@@ -26,7 +26,7 @@ export function Navbar({ section }: { section: string }) {
           <img src="./ksucet-light.png" alt="KSU CET" className="h-8 sm:h-10 w-auto dark:hidden" />
           <img src="./ksucet-dark.png" alt="KSU CET" className="h-8 sm:h-10 w-auto hidden dark:block" />
           <span className="w-px h-8 bg-line mx-0 sm:mx-1" aria-hidden />
-          <img src="./logo.png" alt="SAC LEARN logo" className="h-9 sm:h-11 w-auto rounded-lg bg-white" />
+          <img src="./logo.png" alt="SAC LEARN logo" className="h-9 w-9 sm:h-11 sm:w-11 rounded-xl" />
           <span className="leading-tight min-w-0">
             <span className="block font-semibold text-sm sm:text-[15px] whitespace-nowrap">SAC LEARN</span>
             <span className="hidden sm:block text-[11px] text-subtle font-medium">An interactive learning platform</span>
